@@ -1,0 +1,182 @@
+[
+  {
+    "id": "g1",
+    "name": "Classic Beaker Water Pipe",
+    "price": 120.00,
+    "category": "glass",
+    "subcategory": "water-pipes",
+    "image": "https://placehold.co/400x400/111111/ffffff?text=Beaker+Pipe",
+    "description": "Thick, durable borosilicate glass beaker pipe with an ice catcher for smooth, cool hits. 12 inches tall.",
+    "rating": 4.8
+  },
+  {
+    "id": "g2",
+    "name": "Mini Recycler Dab Rig",
+    "price": 150.00,
+    "category": "glass",
+    "subcategory": "dab-rigs",
+    "image": "https://placehold.co/400x400/111111/ffffff?text=Recycler+Rig",
+    "description": "Compact recycler rig designed for maximum flavor retention. Includes a quartz banger.",
+    "rating": 4.9
+  },
+  {
+    "id": "g3",
+    "name": "Spoon Hand Pipe",
+    "price": 35.00,
+    "category": "glass",
+    "subcategory": "hand-pipes",
+    "image": "https://placehold.co/400x400/111111/ffffff?text=Hand+Pipe",
+    "description": "Heavy glass spoon pipe with deep bowl and side carb. Assorted colors.",
+    "rating": 4.5
+  },
+  {
+    "id": "g4",
+    "name": "Straight Tube Water Pipe",
+    "price": 110.00,
+    "category": "glass",
+    "subcategory": "water-pipes",
+    "image": "https://placehold.co/400x400/111111/ffffff?text=Straight+Tube",
+    "description": "Classic straight tube design with honeycomb percolator for incredible diffusion.",
+    "rating": 4.7
+  },
+  {
+    "id": "v1",
+    "name": "Wicked Auto-Draw Pen",
+    "price": 25.00,
+    "category": "vapes",
+    "subcategory": "batteries",
+    "image": "https://placehold.co/400x400/111111/ffffff?text=Vape+Pen",
+    "description": "Sleek, buttonless auto-draw 510 thread battery. 3 voltage settings.",
+    "rating": 4.6
+  },
+  {
+    "id": "v2",
+    "name": "Premium Wax Vaporizer",
+    "price": 85.00,
+    "category": "vapes",
+    "subcategory": "vaporizers",
+    "image": "https://placehold.co/400x400/111111/ffffff?text=Wax+Vape",
+    "description": "Portable concentrate vaporizer with quartz coils and variable temperature control.",
+    "rating": 4.8
+  },
+  {
+    "id": "v3",
+    "name": "Disposable THC Vape",
+    "price": 35.00,
+    "category": "vapes",
+    "subcategory": "disposables",
+    "image": "https://placehold.co/400x400/111111/ffffff?text=THC+Disposable",
+    "description": "2-gram disposable vape loaded with premium distillate.",
+    "rating": 4.4
+  },
+  {
+    "id": "n1",
+    "name": "GeekBar Pulse - Watermelon Ice",
+    "price": 22.00,
+    "category": "nicotine",
+    "subcategory": "disposables",
+    "image": "https://placehold.co/400x400/111111/ffffff?text=Nic+Disposable",
+    "description": "Premium disposable nicotine vape with dual mesh coil and smart display screen.",
+    "rating": 4.9
+  },
+  {
+    "id": "n2",
+    "name": "Wicked Salt Nic (30ml)",
+    "price": 18.00,
+    "category": "nicotine",
+    "subcategory": "e-liquids",
+    "image": "https://placehold.co/400x400/111111/ffffff?text=Nic+Salt",
+    "description": "Smooth hitting nicotine salt e-liquid. Available in 5% (50mg).",
+    "rating": 4.7
+  },
+  {
+    "id": "n3",
+    "name": "Replacement Pods (4 Pack)",
+    "price": 15.00,
+    "category": "nicotine",
+    "subcategory": "pods",
+    "image": "https://placehold.co/400x400/111111/ffffff?text=Vape+Pods",
+    "description": "Pack of 4 refillable replacement pods for your favorite pod system.",
+    "rating": 4.6
+  },
+  {
+    "id": "f1",
+    "name": "Wicked Reserve THCA Flower (3.5g)",
+    "price": 45.00,
+    "category": "flower",
+    "subcategory": "thca-flower",
+    "image": "https://placehold.co/400x400/111111/ffffff?text=THCA+Flower",
+    "description": "Top shelf, indoor-grown THCA flower. Dense, frosty buds with potent terpene profiles.",
+    "rating": 5.0
+  },
+  {
+    "id": "f2",
+    "name": "Infused Preroll Pack",
+    "price": 30.00,
+    "category": "flower",
+    "subcategory": "prerolls",
+    "image": "https://placehold.co/400x400/111111/ffffff?text=Prerolls",
+    "description": "Pack of 5 half-gram prerolls infused with THCA diamonds and dusted in kief.",
+    "rating": 4.9
+  },
+  {
+    "id": "f3",
+    "name": "House Blend Preroll (1g)",
+    "price": 10.00,
+    "category": "flower",
+    "subcategory": "prerolls",
+    "image": "https://placehold.co/400x400/111111/ffffff?text=Single+Preroll",
+    "description": "A perfect 1-gram preroll of our signature house blend.",
+    "rating": 4.5
+  },
+  {
+    "id": "e1",
+    "name": "Mystic Gummies (10 Pack)",
+    "price": 25.00,
+    "category": "edibles",
+    "subcategory": "gummies",
+    "image": "https://placehold.co/400x400/111111/ffffff?text=Gummies",
+    "description": "Delicious fruit-flavored gummies, precisely dosed for a consistent experience.",
+    "rating": 4.7
+  },
+  {
+    "id": "e2",
+    "name": "High-Potency Chocolate Bar",
+    "price": 30.00,
+    "category": "edibles",
+    "subcategory": "chocolates",
+    "image": "https://placehold.co/400x400/111111/ffffff?text=Chocolate",
+    "description": "Rich dark chocolate bar broken into 10 precisely dosed squares.",
+    "rating": 4.8
+  },
+  {
+    "id": "a1",
+    "name": "Titanium 4-Piece Grinder",
+    "price": 40.00,
+    "category": "accessories",
+    "subcategory": "grinders",
+    "image": "https://placehold.co/400x400/111111/ffffff?text=Grinder",
+    "description": "Aircraft-grade aluminum grinder with sharp diamond teeth and kief catcher.",
+    "rating": 4.9
+  },
+  {
+    "id": "a2",
+    "name": "Quartz Banger (14mm Male)",
+    "price": 20.00,
+    "category": "accessories",
+    "subcategory": "bangers",
+    "image": "https://placehold.co/400x400/111111/ffffff?text=Quartz+Banger",
+    "description": "Premium thick-bottom quartz banger for optimal heat retention.",
+    "rating": 4.6
+  },
+  {
+    "id": "a3",
+    "name": "Glass Cleaner Solution",
+    "price": 15.00,
+    "category": "accessories",
+    "subcategory": "cleaning",
+    "image": "https://placehold.co/400x400/111111/ffffff?text=Cleaner",
+    "description": "Heavy-duty cleaner to keep your glass and rigs sparkling like new.",
+    "rating": 4.5
+  }
+]

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#0a0a0a"/>
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-size="250" fill="#D4AF37" font-family="sans-serif" font-weight="bold">WS</text>
+  <path d="M 150 380 Q 256 480 362 380" stroke="#D4AF37" stroke-width="20" fill="transparent"/>
+</svg>

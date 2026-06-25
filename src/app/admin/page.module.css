@@ -1,0 +1,83 @@
+.title {
+  font-size: 2rem;
+  color: var(--text-color);
+  margin-bottom: 2rem;
+}
+
+.sectionTitle {
+  font-size: 1.5rem;
+  color: var(--text-color);
+  margin: 3rem 0 1.5rem;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.statCard {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.statCard h3 {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.statNumber {
+  margin: 0;
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--green-primary);
+}
+
+.statLink {
+  color: var(--red-primary);
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: auto;
+}
+
+.statLink:hover {
+  text-decoration: underline;
+}
+
+.categoryCard {
+  padding: 2rem;
+}
+
+.categoryList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.categoryList li {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--panel-border);
+}
+
+.categoryList li:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.catName {
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+.catCount {
+  color: var(--text-muted);
+}

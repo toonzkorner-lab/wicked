@@ -48,14 +48,14 @@
 
 .links {
   display: flex;
-  gap: 1.5rem;
-  flex-wrap: wrap;
+  gap: 1rem;
+  flex-wrap: nowrap;
   justify-content: flex-end;
 }
 
 .link {
   font-weight: 500;
-  font-size: 1rem;
+  font-size: 0.95rem;
   position: relative;
   color: #ffffff;
   white-space: nowrap;
@@ -191,7 +191,6 @@
   background: var(--panel-bg);
   border: 1px solid var(--panel-border);
   border-radius: 4px;
-  overflow: hidden;
   height: 36px;
 }
 
@@ -246,9 +245,24 @@
   transform-origin: 1px;
 }
 
+.mobileSearchForm {
+  display: none;
+}
+
 @media (max-width: 900px) {
   .hamburger {
     display: flex;
+  }
+
+  .mobileSearchForm {
+    display: flex !important;
+    width: 100%;
+    margin-bottom: 1rem;
+    position: relative;
+    background: var(--panel-bg);
+    border: 1px solid var(--panel-border);
+    border-radius: 4px;
+    height: 36px;
   }
 
   .links {

@@ -1,0 +1,89 @@
+.fomoPopup {
+  position: fixed;
+  bottom: 2rem;
+  left: 2rem;
+  background: var(--panel-bg);
+  border: 1px solid var(--panel-border);
+  border-radius: 8px;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  transform: translateY(100px);
+  opacity: 0;
+  transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  z-index: 9999;
+  pointer-events: none;
+  max-width: 350px;
+}
+
+.fomoPopup.visible {
+  transform: translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.iconWrapper {
+  background: rgba(244, 67, 54, 0.1);
+  color: var(--red-primary);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.content {
+  flex: 1;
+}
+
+.text {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+.text strong {
+  color: white;
+}
+
+.item {
+  color: var(--gold-primary);
+  font-weight: bold;
+}
+
+.time {
+  margin: 0.2rem 0 0 0;
+  font-size: 0.75rem;
+  color: #888;
+}
+
+.closeBtn {
+  background: none;
+  border: none;
+  color: #666;
+  font-size: 1.2rem;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s;
+}
+
+.closeBtn:hover {
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .fomoPopup {
+    bottom: 5rem; /* Above mobile nav */
+    left: 1rem;
+    right: 1rem;
+    max-width: none;
+  }
+}

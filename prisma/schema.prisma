@@ -1,0 +1,164 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("WICKED_DB_URL")
+}
+
+model User {
+  id        String   @id @default(cuid())
+  name      String
+  email     String   @unique
+  password  String
+  role      String   @default("customer")
+  points    Int      @default(0)
+  createdAt DateTime @default(now())
+  orders        Order[]
+  reviews       Review[]
+  favorites     Favorite[]
+  abandonedCart AbandonedCart?
+  subscriptions Subscription[]
+  giftCards     GiftCard[]
+}
+
+model Product {
+  id          String   @id @default(cuid())
+  name        String
+  price       Float
+  category    String
+  subcategory String
+  image       String
+  video       String?
+  description String
+  rating      Float    @default(5.0)
+  inventory   Int      @default(0)
+  tags        String?
+  badge       String?
+  gallery     String[] @default([])
+  variants    String?  // JSON string
+  isSubscriptionEligible Boolean @default(false)
+  createdAt   DateTime @default(now())
+  reviews     Review[]
+  favorites   Favorite[]
+  subscriptions Subscription[]
+}
+
+model Order {
+  id              String      @id @default(cuid())
+  userId          String?
+  user            User?       @relation(fields: [userId], references: [id])
+  total           Float
+  status          String      @default("pending")
+  shippingDetails String
+  couponCode      String?
+  giftCardCode    String?
+  giftCardAmount  Float       @default(0)
+  pointsEarned    Int         @default(0)
+  pointsUsed      Int         @default(0)
+  createdAt       DateTime    @default(now())
+  updatedAt       DateTime    @default(now()) @updatedAt
+  items           OrderItem[]
+}
+
+model OrderItem {
+  id        String  @id @default(cuid())
+  orderId   String
+  order     Order   @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  productId String
+  product   String  // JSON snapshot of product
+  quantity  Int
+  price     Float
+}
+
+model Review {
+  id               String   @id @default(cuid())
+  productId        String
+  product          Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+  userId           String
+  user             User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  rating           Int
+  comment          String
+  helpfulCount     Int      @default(0)
+  verifiedPurchase Boolean  @default(false)
+  createdAt        DateTime @default(now())
+}
+
+model Newsletter {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  createdAt DateTime @default(now())
+}
+
+model Coupon {
+  id            String   @id @default(cuid())
+  code          String   @unique
+  discountType  String   // "percentage" or "fixed"
+  discountValue Float
+  isActive      Boolean  @default(true)
+  expiresAt     DateTime?
+  minSpend      Float?
+  usageLimit    Int?
+  usageCount    Int      @default(0)
+  onePerUser    Boolean  @default(false)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+}
+
+model GiftCard {
+  id        String   @id @default(cuid())
+  code      String   @unique
+  balance   Float
+  isActive  Boolean  @default(true)
+  ownerId   String?
+  owner     User?    @relation(fields: [ownerId], references: [id])
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Favorite {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  productId String
+  product   Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+
+  @@unique([userId, productId])
+}
+
+model AbandonedCart {
+  id        String   @id @default(cuid())
+  userId    String   @unique
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  cartData  String   // JSON string of the cart items
+  updatedAt DateTime @updatedAt
+}
+
+model Subscription {
+  id            String    @id @default(cuid())
+  userId        String
+  user          User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  productId     String
+  product       Product   @relation(fields: [productId], references: [id], onDelete: Cascade)
+  variantName   String?
+  quantity      Int
+  price         Float
+  frequency     String    @default("monthly")
+  status        String    @default("active")
+  nextDelivery  DateTime
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+}
+
+model BlogPost {
+  id        String   @id @default(cuid())
+  title     String
+  slug      String   @unique
+  content   String
+  image     String?
+  published Boolean  @default(true)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}

@@ -1,0 +1,78 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.title {
+  color: var(--gold-primary);
+  font-size: 2rem;
+  margin: 0;
+}
+
+.tableContainer {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th, .table td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--panel-border);
+}
+
+.table th {
+  color: var(--text-secondary);
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+.orderId {
+  font-family: monospace;
+  color: var(--gold-secondary);
+}
+
+.total {
+  font-weight: bold;
+  color: var(--green-primary);
+}
+
+.muted {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.viewBtn {
+  background: transparent;
+  color: var(--gold-primary);
+  border: 1px solid var(--gold-primary);
+  padding: 0.4rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.viewBtn:hover {
+  background: var(--gold-primary);
+  color: var(--bg-color-dark);
+}
+
+.select {
+  padding: 0.4rem;
+  background: var(--bg-color);
+  color: white;
+  border: 1px solid var(--panel-border);
+  border-radius: 4px;
+}
+
+.emptyState {
+  text-align: center;
+  padding: 3rem !important;
+  color: var(--text-secondary);
+}

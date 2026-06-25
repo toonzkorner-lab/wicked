@@ -1,0 +1,20 @@
+[
+  {
+    "id": "usr_wqzycmbql",
+    "name": "Juan Socarras",
+    "email": "jsocarras499@outlook.com",
+    "password": "Juanryan4@@1",
+    "role": "admin",
+    "createdAt": "2026-06-15T14:18:09.368Z",
+    "orders": []
+  },
+  {
+    "id": "usr_admin",
+    "name": "Wicked Admin",
+    "email": "admin@wickedsmokes.com",
+    "password": "wicked123",
+    "role": "owner",
+    "createdAt": "2026-06-15T14:18:09.368Z",
+    "orders": []
+  }
+]

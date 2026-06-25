@@ -1,0 +1,128 @@
+.adminLayout {
+  display: flex;
+  min-height: 100vh;
+  background-color: #050505;
+}
+
+@media (max-width: 768px) {
+  .adminLayout {
+    flex-direction: column;
+  }
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  color: var(--text-color);
+  font-family: var(--font-brand);
+  font-size: 2rem;
+}
+
+.sidebar {
+  width: 250px;
+  background-color: var(--panel-bg);
+  border-right: 1px solid var(--panel-border);
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 0;
+  position: fixed;
+  height: 100vh;
+  top: 0;
+  left: 0;
+  z-index: 100;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+    border-right: none;
+    border-bottom: 1px solid var(--panel-border);
+  }
+}
+
+.logo {
+  padding: 0 2rem 2rem;
+  border-bottom: 1px solid var(--panel-border);
+  margin-bottom: 2rem;
+}
+
+.logo h2 {
+  color: var(--text-color);
+  margin: 0;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.navLink {
+  padding: 1rem 2rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.2s;
+  border-left: 3px solid transparent;
+}
+
+.navLink:hover {
+  color: var(--text-color);
+  background-color: rgba(255,255,255,0.05);
+}
+
+.active {
+  color: var(--green-primary);
+  background-color: rgba(57, 255, 20, 0.05);
+  border-left-color: var(--green-primary);
+}
+
+.logoutWrapper {
+  padding: 2rem;
+  border-top: 1px solid var(--panel-border);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.logoutBtn {
+  background: transparent;
+  border: 1px solid var(--red-primary);
+  color: var(--red-primary);
+  padding: 0.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.logoutBtn:hover {
+  background: var(--red-primary);
+  color: #fff;
+}
+
+.storeLink {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.storeLink:hover {
+  color: var(--text-color);
+}
+
+.mainContent {
+  flex: 1;
+  padding: 2rem;
+  margin-left: 250px;
+}
+
+@media (max-width: 768px) {
+  .mainContent {
+    margin-left: 0;
+    padding: 1rem;
+  }
+}

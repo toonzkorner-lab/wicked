@@ -1,0 +1,32 @@
+.recentSection {
+  margin-top: 4rem;
+}
+
+.recentTitle {
+  font-family: var(--font-outfit), sans-serif;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.recentGrid {
+  display: flex;
+  gap: 2rem;
+  overflow-x: auto;
+  padding-bottom: 1rem;
+  scrollbar-width: thin;
+  scrollbar-color: var(--accent) transparent;
+}
+
+.recentGrid::-webkit-scrollbar {
+  height: 8px;
+}
+
+.recentGrid::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.recentGrid::-webkit-scrollbar-thumb {
+  background-color: var(--accent);
+  border-radius: 4px;
+}
